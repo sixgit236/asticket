@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - AS TICKET</title>
+  <link rel="stylesheet" href="/asticket/assets/css/style.css?v=2">
+</head>
+<body>
+
+  <div id="entete-conteneur"></div>
+
+  <main>
+    <section class="carte-formulaire">
+      <h1>Creer un compte</h1>
+
+      <div id="message" class="message"></div>
+
+      <form id="form-inscription">
+        <div class="groupe">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom">
+        </div>
+
+        <div class="groupe">
+          <label for="email">Adresse email</label>
+          <input type="email" id="email" name="email" placeholder="exemple@mail.com">
+        </div>
+
+        <div class="groupe">
+          <label for="mot_de_passe">Mot de passe</label>
+          <input type="password" id="mot_de_passe" name="mot_de_passe" placeholder="6 caracteres minimum">
+        </div>
+
+        <div class="groupe">
+          <label for="confirmation">Confirmer le mot de passe</label>
+          <input type="password" id="confirmation" name="confirmation" placeholder="Repetez le mot de passe">
+        </div>
+
+        <button type="submit" class="bouton">S'inscrire</button>
+      </form>
+
+      <p class="lien-bas">Deja un compte ? <a href="/asticket/connexion.html">Se connecter</a></p>
+    </section>
+  </main>
+
+  <div id="pied-conteneur"></div>
+
+  <script src="/asticket/assets/js/commun.js"></script>
+  <script src="/asticket/assets/js/inscription.js"></script>
+</body>

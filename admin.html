@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration - AS TICKET</title>
+  <link rel="stylesheet" href="/asticket/assets/css/style.css?v=3">
+</head>
+<body>
+
+  <div id="entete-conteneur"></div>
+
+  <main>
+    <section class="conteneur section">
+      <h1>Espace administrateur</h1>
+
+      <div class="carte-formulaire carte-large">
+        <h2>Ajouter un evenement</h2>
+
+        <div id="message" class="message"></div>
+
+        <form id="form-evenement">
+          <div class="grille-formulaire">
+            <div class="groupe">
+              <label for="titre">Titre</label>
+              <input type="text" id="titre" name="titre" placeholder="Nom de l'evenement">
+            </div>
+
+            <div class="groupe">
+              <label for="id_categorie">Categorie</label>
+              <select id="id_categorie" name="id_categorie"></select>
+            </div>
+
+            <div class="groupe">
+              <label for="lieu">Lieu</label>
+              <input type="text" id="lieu" name="lieu" placeholder="Salle, stade, theatre...">
+            </div>
+
+            <div class="groupe">
+              <label for="ville">Ville</label>
+              <input type="text" id="ville" name="ville" placeholder="Ville">
+            </div>
+
+            <div class="groupe">
+              <label for="date_evenement">Date et heure</label>
+              <input type="datetime-local" id="date_evenement" name="date_evenement">
+            </div>
+
+            <div class="groupe">
+              <label for="prix">Prix du billet (MRU)</label>
+<input type="number" id="prix" name="prix" min="0" step="1" placeholder="500">
+            </div>
+
+            <div class="groupe">
+              <label for="places">Nombre de places</label>
+              <input type="number" id="places" name="places" min="1" placeholder="100">
+            </div>
+          </div>
+
+          <div class="groupe">
+            <label for="description">Description</label>
+            <textarea id="description" name="description" placeholder="Decrivez l'evenement"></textarea>
+          </div>
+
+          <button type="submit" class="bouton">Ajouter l'evenement</button>
+        </form>
+      </div>
+
+      <h2>Evenements existants</h2>
+      <div class="tableau-conteneur">
+        <table class="tableau">
+          <thead>
+            <tr>
+              <th>Titre</th>
+              <th>Categorie</th>
+              <th>Lieu</th>
+              <th>Ville</th>
+              <th>Date</th>
+              <th>Prix</th>
+              <th>Places</th>
+            </tr>
+          </thead>
+          <tbody id="liste-evenements"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="pied-conteneur"></div>
+
+  <script src="/asticket/assets/js/commun.js"></script>
+  <script src="/asticket/assets/js/admin.js"></script>
+</body>
+</html>

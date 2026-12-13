@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evenements - AS TICKET</title>
+  <link rel="stylesheet" href="/asticket/assets/css/style.css?v=4">
+</head>
+<body>
+
+  <div id="entete-conteneur"></div>
+
+  <main>
+    <section class="conteneur section">
+      <h1>Evenements</h1>
+
+      <div class="filtres">
+        <input type="text" id="recherche" placeholder="Rechercher un evenement ou un lieu...">
+
+        <select id="filtre-categorie">
+          <option value="">Toutes les categories</option>
+        </select>
+
+        <select id="filtre-ville">
+          <option value="">Toutes les villes</option>
+        </select>
+
+        <select id="tri">
+          <option value="date">Date la plus proche</option>
+          <option value="prix-croissant">Prix croissant</option>
+          <option value="prix-decroissant">Prix decroissant</option>
+        </select>
+      </div>
+
+      <p class="compteur" id="compteur"></p>
+
+      <div class="grille-evenements" id="liste-evenements"></div>
+    </section>
+  </main>
+
+  <div id="pied-conteneur"></div>
+
+  <script src="/asticket/assets/js/commun.js"></script>
+  <script src="/asticket/assets/js/evenements.js"></script>
+</body>
+</html>
